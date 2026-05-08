@@ -1,0 +1,154 @@
+From c30abb588d9cbc7fe50054e0190a446410368bc6 Mon Sep 17 00:00:00 2001
+From: avishalom <avishalom@gmail.com>
+Date: Mon, 4 May 2026 00:14:17 -0400
+Subject: [PATCH] fix: correct typos 'hypoxi' to 'hypoxia' and
+ 'fatigues/fatigue person' to 'fatigued person'
+
+---
+ GEMINI.md                               | 67 +++++++++++++++++++++++++
+ docs/HagarStudyGuide.MD                 |  4 +-
+ docs/annex-a.md                         |  5 +-
+ src/lib/data/annex-a-question-bank.json |  8 +--
+ 4 files changed, 75 insertions(+), 9 deletions(-)
+ create mode 100644 GEMINI.md
+
+diff --git a/GEMINI.md b/GEMINI.md
+new file mode 100644
+index 0000000..1c5369f
+--- /dev/null
++++ b/GEMINI.md
+@@ -0,0 +1,67 @@
++# GEMINI.md - HAGAR Pro
++
++## Project Overview
++HAGAR Pro is an interactive, open-source educational platform designed to help Canadian hang glider and paraglider pilots prepare for the Transport Canada **Hang Glider Air Regulations (HAGAR)** exam. It is built using **Astro** and the **Starlight** documentation framework, providing a structured curriculum, interactive quizzes, and progress tracking.
++
++### Key Technologies
++- **Framework:** [Astro](https://astro.build/) with [Starlight](https://starlight.astro.build/)
++- **Components:** [React](https://react.dev/) (for interactive tools and quizzes)
++- **State Management:** [Nanostores](https://github.com/nanostores/nanostores) (with persistent storage for progress tracking)
++- **Content:** MDX (Markdown with JSX)
++- **Tooling:** [oxlint](https://oxc-project.github.io/docs/guide/usage/linter.html) and [oxfmt](https://oxc-project.github.io/docs/guide/usage/formatter.html) for fast linting and formatting.
++
++## Project Structure
++- `src/content/docs/curriculum/`: Contains the core course content, organized by section (1-7).
++- `src/components/`: Custom UI components, including:
++    - `quiz/`: Quiz logic and components.
++    - `starlight/`: Custom Starlight overrides (Head, Footer, etc.).
++    - `tools/`: Interactive learning tools (e.g., map tools).
++- `src/lib/stores/`: State management for user progress.
++- `src/assets/`: Static assets, images, and diagrams.
++
++## Building and Running
++
++### Development
++To start the development server with live reloading:
++```bash
++npm run dev
++# or
++pnpm dev
++```
++
++### Production Build
++To build the site for production:
++```bash
++npm run build
++# or
++pnpm build
++```
++The output will be in the `dist/` directory.
++
++### Linting and Formatting
++This project uses `oxlint` and `oxfmt` for high-performance code quality checks.
++```bash
++# Run linter
++npm run lint
++
++# Run formatter
++npm run fmt
++
++# Fix linting issues automatically
++npm run lint:fix
++```
++
++## Development Conventions
++
++### Content Management
++- **Curriculum Files:** All course lessons are MDX files located in `src/content/docs/curriculum/`.
++- **Quizzes:** Each section typically ends with a `quiz-*.mdx` file that imports and utilizes the `<Quiz />` component.
++- **Images:** Use optimized images in `src/assets/`. Starlight/Astro will handle optimization during build.
++
++### Coding Standards
++- **Components:** Prefer React for complex interactive state; use Astro components for static or low-interactivity UI.
++- **Styling:** Custom styles are located in `src/styles/custom.css` and integrated via `astro.config.mjs`.
++- **State:** Use Nanostores for any state that needs to persist across pages (like lesson completion).
++
++### Git Workflow
++- The project uses `husky` and `lint-staged` to ensure code is formatted before committing.
+diff --git a/docs/HagarStudyGuide.MD b/docs/HagarStudyGuide.MD
+index febb8bb..3c7079a 100644
+--- a/docs/HagarStudyGuide.MD
++++ b/docs/HagarStudyGuide.MD
+@@ -758,8 +758,8 @@ These are practice questions that may prove useful in preparing for the HAGAR ex
+ 
+ - a. Financial or family problems do not influence fatigue
+ - b. Fatigue slows reaction time and contributes to errors.
+-- c. A fatigues person recuperates more quickly as altitude is gained
+-- d. A fatigue person must have food immediately before and after a flight
++- c. A fatigued person recuperates more quickly as altitude is gained
++- d. A fatigued person must have food immediately before and after a flight
+   After any underwater activity where compressed air is used for respiration, it is recommended that within 24 hours following such activity a pilot should
+ 
+ - a. not fly
+diff --git a/docs/annex-a.md b/docs/annex-a.md
+index d834d82..bed2d3b 100644
+--- a/docs/annex-a.md
++++ b/docs/annex-a.md
+@@ -188,9 +188,8 @@ us to any discrepancies between this Study Guide and the Examination.
+ 30. Select the statement that best describe the effects of fatigue.
+     a. Financial or family problems do not influence fatigue
+     b. Fatigue slows reaction time and contributes to errors.
+-    c. A fatigues person recuperates more quickly as altitude is gained
+-    d. A fatigue person must have food immediately before and after a flight
+-31. After any underwater activity where compressed air is used for respiration, it is
++    c. A fatigued person recuperates more quickly as altitude is gained
++    d. A fatigued person must have food immediately before and after a flight31. After any underwater activity where compressed air is used for respiration, it is
+     recommended that within 24 hours following such activity a pilot should
+     a. not fly
+     b. restrict flights to altitude of less than 7000 feet
+diff --git a/src/lib/data/annex-a-question-bank.json b/src/lib/data/annex-a-question-bank.json
+index 303292b..cb660f9 100644
+--- a/src/lib/data/annex-a-question-bank.json
++++ b/src/lib/data/annex-a-question-bank.json
+@@ -149,7 +149,7 @@
+     {
+       "id": "Q13",
+       "section": "Chapter 6: Human Factors",
+-      "question": "The effect of alcohol decreases the brain's tolerance to hypoxi",
++      "question": "The effect of alcohol decreases the brain's tolerance to hypoxia",
+       "answer": "b",
+       "choices": {
+         "a": "Decreases with an increase in altitude",
+@@ -293,7 +293,7 @@
+     {
+       "id": "Q25",
+       "section": "Chapter 6: Human Factors",
+-      "question": "At high altitude, a pilot is subject to hypoxi",
++      "question": "At high altitude, a pilot is subject to hypoxia",
+       "answer": "d",
+       "choices": {
+         "a": "Excess carbon monoxide in the hemoglobin",
+@@ -358,8 +358,8 @@
+       "choices": {
+         "a": "Financial or family problems do not influence fatigue",
+         "b": "Fatigue slows reaction time and contributes to errors.",
+-        "c": "A fatigues person recuperates more quickly as altitude is gained",
+-        "d": "A fatigue person must have food immediately before and after a flight"
++        "c": "A fatigued person recuperates more quickly as altitude is gained",
++        "d": "A fatigued person must have food immediately before and after a flight"
+       }
+     },
+     {
+-- 
+2.39.5 (Apple Git-154)
+

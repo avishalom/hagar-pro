@@ -1,3 +1,4 @@
+import { useMemo } from 'react'
 import type { QuestionCardQuestion } from './questionCardTypes'
 import { parseAlphaListPrompt } from './questionUtils'
 
@@ -48,6 +49,10 @@ export function QuestionCard({
   onSelectAnswer,
 }: QuestionCardProps) {
   const feedback = getFeedback(question, selectedAnswer)
+  const shuffledChoices = useMemo(
+    () => [...question.choices].sort(() => Math.random() - 0.5),
+    [question.id],
+  )
 
   return (
     <fieldset
@@ -81,7 +86,7 @@ export function QuestionCard({
       </legend>
 
       <div className="quiz-choices">
-        {question.choices.map((choice) => {
+        {shuffledChoices.map((choice) => {
           const isCorrectChoice = choice.value === question.correctAnswer
           const isSelectedChoice = selectedAnswer === choice.value
           let state = ''

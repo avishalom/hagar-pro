@@ -1,0 +1,865 @@
+{
+  "version": "1.0-2024",
+  "questionCount": 71,
+  "questions": [
+    {
+      "id": "P1",
+      "section": "Chapter 1: Air Regulations",
+      "question": "The pilot-in-command of an aircraft is responsible for",
+      "answer": "b",
+      "choices": {
+        "a": "Filing a flight plan before all flights",
+        "b": "The safe conduct of the flight",
+        "c": "Ensuring all passengers are licensed pilots",
+        "d": "Obtaining ATC clearance before any VFR flight"
+      }
+    },
+    {
+      "id": "P2",
+      "section": "Chapter 1: Air Regulations",
+      "question": "Under Canadian aviation regulations, a pilot may deviate from the CARs",
+      "answer": "c",
+      "choices": {
+        "a": "When operating in uncontrolled airspace",
+        "b": "When weather is below VFR minimums",
+        "c": "When an emergency requires immediate action",
+        "d": "When instructed to do so by a certified flight instructor"
+      }
+    },
+    {
+      "id": "P3",
+      "section": "Chapter 1: Air Regulations",
+      "question": "Which of the following documents must be carried on board a Canadian registered aircraft during flight?",
+      "answer": "b",
+      "choices": {
+        "a": "Journey logbook",
+        "b": "Certificate of Registration",
+        "c": "Pilot's logbook",
+        "d": "Aircraft maintenance log"
+      }
+    },
+    {
+      "id": "P4",
+      "section": "Chapter 1: Air Regulations",
+      "question": "An aircraft being overtaken by another aircraft",
+      "answer": "b",
+      "choices": {
+        "a": "Shall immediately reduce speed",
+        "b": "Has the right of way and shall maintain its course and speed",
+        "c": "Shall alter heading to the right",
+        "d": "Shall descend to make room"
+      }
+    },
+    {
+      "id": "P5",
+      "section": "Chapter 1: Air Regulations",
+      "question": "In the right-of-way hierarchy, which aircraft type must give way to all others?",
+      "answer": "c",
+      "choices": {
+        "a": "Gliders",
+        "b": "Airships",
+        "c": "Powered aircraft",
+        "d": "Balloons"
+      }
+    },
+    {
+      "id": "P6",
+      "section": "Chapter 1: Air Regulations",
+      "question": "Under Canadian aviation regulations, a pilot must wait at least ______ hours after consuming alcohol before exercising pilot-in-command privileges",
+      "answer": "b",
+      "choices": {
+        "a": "6",
+        "b": "8",
+        "c": "12",
+        "d": "24"
+      }
+    },
+    {
+      "id": "P7",
+      "section": "Chapter 1: Air Regulations",
+      "question": "An ATC \"clearance\" authorizes a pilot to",
+      "answer": "b",
+      "choices": {
+        "a": "Proceed with a proposed action, relieving the pilot of all responsibility",
+        "b": "Proceed with a proposed action, which does not relieve the pilot of responsibility for collision avoidance",
+        "c": "Enter any class of airspace without further communication",
+        "d": "Deviate from any aviation regulation"
+      }
+    },
+    {
+      "id": "P8",
+      "section": "Chapter 1: Air Regulations",
+      "question": "Which organization in Canada is responsible for investigating aviation accidents?",
+      "answer": "c",
+      "choices": {
+        "a": "Transport Canada",
+        "b": "NavCanada",
+        "c": "The Transportation Safety Board of Canada (TSB)",
+        "d": "The Royal Canadian Mounted Police"
+      }
+    },
+    {
+      "id": "P9",
+      "section": "Chapter 1: Air Regulations",
+      "question": "Aerobatic flight is defined as",
+      "answer": "b",
+      "choices": {
+        "a": "Any bank angle greater than 30 degrees",
+        "b": "An intentional maneuver involving an abrupt change in attitude, an abnormal attitude, or abnormal acceleration",
+        "c": "Any flight above 10,000 feet AGL",
+        "d": "Any flight in instrument meteorological conditions"
+      }
+    },
+    {
+      "id": "P10",
+      "section": "Chapter 1: Air Regulations",
+      "question": "A Special VFR clearance allows flight within a control zone when visibility is below VFR minimums but at least",
+      "answer": "b",
+      "choices": {
+        "a": "½ mile",
+        "b": "1 mile",
+        "c": "2 miles",
+        "d": "3 miles"
+      }
+    },
+    {
+      "id": "P11",
+      "section": "Chapter 1: Air Regulations",
+      "question": "The \"see and avoid\" concept requires a pilot to",
+      "answer": "b",
+      "choices": {
+        "a": "Operate only in visual meteorological conditions",
+        "b": "Maintain vigilance and take action to avoid collision with other aircraft",
+        "c": "File a VFR flight plan before all cross-country flights",
+        "d": "Monitor 121.5 MHz at all times"
+      }
+    },
+    {
+      "id": "P12",
+      "section": "Chapter 1: Air Regulations",
+      "question": "Low flying below 500 feet over a non-populous area is permissible provided the flight",
+      "answer": "a",
+      "choices": {
+        "a": "Does not create a hazard to persons or property and maintains 500 feet from any person, vessel, vehicle, or structure",
+        "b": "Is authorized by NavCanada",
+        "c": "Is conducted at speeds below 60 knots",
+        "d": "Is only conducted by commercially certified pilots"
+      }
+    },
+    {
+      "id": "P13",
+      "section": "Chapter 1: Air Regulations",
+      "question": "A Certificate of Airworthiness certifies that the aircraft",
+      "answer": "b",
+      "choices": {
+        "a": "Has been recently maintained by a licensed engineer",
+        "b": "Meets the required type design and is in a condition for safe operation",
+        "c": "Is approved for commercial operations only",
+        "d": "Has been inspected within the last 12 months"
+      }
+    },
+    {
+      "id": "P14",
+      "section": "Chapter 1: Air Regulations",
+      "question": "When two aircraft are approaching the same runway to land, right of way belongs to",
+      "answer": "a",
+      "choices": {
+        "a": "The aircraft at the lower altitude",
+        "b": "The aircraft at the higher altitude",
+        "c": "The faster aircraft",
+        "d": "The aircraft that made radio contact first"
+      }
+    },
+    {
+      "id": "P15",
+      "section": "Chapter 1: Air Regulations",
+      "question": "Aircraft navigation lights are required to be displayed",
+      "answer": "c",
+      "choices": {
+        "a": "During daylight hours only",
+        "b": "Whenever flying above 1,000 feet AGL",
+        "c": "From sunset to sunrise",
+        "d": "Only in controlled airspace"
+      }
+    },
+    {
+      "id": "P16",
+      "section": "Chapter 1: Air Regulations",
+      "question": "A pilot experiencing a complete radio failure while in a control zone should",
+      "answer": "b",
+      "choices": {
+        "a": "Land immediately at the nearest uncontrolled field",
+        "b": "Squawk 7600 if equipped with a transponder and comply with ATC light signals",
+        "c": "Climb immediately above the control zone",
+        "d": "Broadcast blind on 126.7 MHz and continue as planned"
+      }
+    },
+    {
+      "id": "P17",
+      "section": "Chapter 1: Air Regulations",
+      "question": "The radio call \"SECURITE, SECURITE, SECURITE\" is used to announce",
+      "answer": "c",
+      "choices": {
+        "a": "A life-threatening emergency",
+        "b": "An urgent situation requiring immediate assistance",
+        "c": "An important navigational or meteorological safety warning",
+        "d": "A routine position report"
+      }
+    },
+    {
+      "id": "P18",
+      "section": "Chapter 1: Air Regulations",
+      "question": "No person shall operate an aircraft in a careless or reckless manner so as to endanger the life or property of",
+      "answer": "b",
+      "choices": {
+        "a": "Persons on board the aircraft only",
+        "b": "Any person",
+        "c": "Persons on board and on the ground only",
+        "d": "Other aircraft operators"
+      }
+    },
+    {
+      "id": "P19",
+      "section": "Chapter 2: VNC Charts",
+      "question": "The VFR Navigation Chart (VNC) is produced at a scale of",
+      "answer": "b",
+      "choices": {
+        "a": "1:250,000",
+        "b": "1:500,000",
+        "c": "1:1,000,000",
+        "d": "1:50,000"
+      }
+    },
+    {
+      "id": "P20",
+      "section": "Chapter 2: VNC Charts",
+      "question": "Isogonic lines on a VNC chart represent",
+      "answer": "b",
+      "choices": {
+        "a": "Lines connecting points of equal barometric pressure",
+        "b": "Lines connecting points of equal magnetic variation",
+        "c": "Lines connecting points of equal elevation",
+        "d": "Lines connecting points of equal wind speed"
+      }
+    },
+    {
+      "id": "P21",
+      "section": "Chapter 2: VNC Charts",
+      "question": "The Maximum Elevation Figure (MEF) shown in each quadrant of a VNC chart indicates",
+      "answer": "b",
+      "choices": {
+        "a": "The average terrain elevation in that quadrant",
+        "b": "The highest terrain and man-made obstacle elevation in that quadrant",
+        "c": "The minimum IFR altitude for that area",
+        "d": "The elevation of the highest aerodrome in that area"
+      }
+    },
+    {
+      "id": "P22",
+      "section": "Chapter 2: VNC Charts",
+      "question": "On a VNC chart, a dashed magenta line typically represents",
+      "answer": "b",
+      "choices": {
+        "a": "The boundary of a military operations area",
+        "b": "A Class E airspace boundary where Class E starts at the surface",
+        "c": "A restricted airspace boundary",
+        "d": "A VFR corridor"
+      }
+    },
+    {
+      "id": "P23",
+      "section": "Chapter 2: VNC Charts",
+      "question": "Contour lines drawn close together on a VNC chart indicate",
+      "answer": "c",
+      "choices": {
+        "a": "Relatively flat terrain",
+        "b": "A body of water",
+        "c": "Steeply sloping terrain",
+        "d": "A densely populated area"
+      }
+    },
+    {
+      "id": "P24",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "Class G airspace in Canada is",
+      "answer": "b",
+      "choices": {
+        "a": "Controlled airspace requiring ATC clearance",
+        "b": "Uncontrolled airspace",
+        "c": "Prohibited airspace",
+        "d": "Reserved for military operations"
+      }
+    },
+    {
+      "id": "P25",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "In Class G airspace above 1,200 feet AGL and below 10,000 feet ASL, the required separation from cloud for VFR flight is at least",
+      "answer": "b",
+      "choices": {
+        "a": "Clear of cloud",
+        "b": "500 feet below cloud, 1,000 feet above cloud, and 1 mile horizontal",
+        "c": "1,000 feet above and below cloud, and 3 miles horizontal",
+        "d": "2,000 feet above and below cloud, and 1 mile horizontal"
+      }
+    },
+    {
+      "id": "P26",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "At what altitude does Canadian domestic airspace become Class A, requiring IFR flight?",
+      "answer": "c",
+      "choices": {
+        "a": "12,500 feet ASL",
+        "b": "14,500 feet ASL",
+        "c": "18,000 feet ASL",
+        "d": "24,000 feet ASL"
+      }
+    },
+    {
+      "id": "P27",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "Transponder code 7700 is used to indicate",
+      "answer": "c",
+      "choices": {
+        "a": "Radio communication failure",
+        "b": "VFR flight",
+        "c": "Emergency",
+        "d": "Hijacking"
+      }
+    },
+    {
+      "id": "P28",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "Transponder code 7600 is used to indicate",
+      "answer": "b",
+      "choices": {
+        "a": "Emergency",
+        "b": "Radio communication failure",
+        "c": "VFR flight",
+        "d": "Hijacking"
+      }
+    },
+    {
+      "id": "P29",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "In Canada, the prefix CYD on an aeronautical chart designates",
+      "answer": "c",
+      "choices": {
+        "a": "An Alert Area",
+        "b": "A Restricted Area",
+        "c": "A Danger Area",
+        "d": "A Military Flying Area"
+      }
+    },
+    {
+      "id": "P30",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "Class E airspace in Canada is best described as",
+      "answer": "b",
+      "choices": {
+        "a": "Uncontrolled airspace surrounding major airports",
+        "b": "Controlled airspace that typically begins at 700 feet AGL in the vicinity of many aerodromes",
+        "c": "High-level controlled airspace above 18,000 feet ASL",
+        "d": "Prohibited airspace around government installations"
+      }
+    },
+    {
+      "id": "P31",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "A control zone (CZ) provides controlled airspace from the surface upward, typically to",
+      "answer": "c",
+      "choices": {
+        "a": "1,500 feet AGL",
+        "b": "2,500 feet AGL",
+        "c": "3,000 feet AGL",
+        "d": "5,000 feet AGL"
+      }
+    },
+    {
+      "id": "P32",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "To enter Class C airspace under VFR, a pilot must",
+      "answer": "b",
+      "choices": {
+        "a": "Hold an instrument rating",
+        "b": "Establish two-way radio communication with ATC and receive a clearance",
+        "c": "File a flight plan with NavCanada",
+        "d": "Have a Mode S transponder only, with no radio contact required"
+      }
+    },
+    {
+      "id": "P33",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "The ADIZ (Air Defense Identification Zone) requires aircraft to",
+      "answer": "c",
+      "choices": {
+        "a": "File an IFR flight plan",
+        "b": "Have a Mode S transponder",
+        "c": "Have an active flight plan or flight notification on file, and make position reports",
+        "d": "Land at a Canadian customs airport before proceeding"
+      }
+    },
+    {
+      "id": "P34",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "At an uncontrolled aerodrome with a designated ground radio station, the frequency for pilot communications is",
+      "answer": "c",
+      "choices": {
+        "a": "Always 126.7 MHz",
+        "b": "Always 121.5 MHz",
+        "c": "The Aerodrome Traffic Frequency (ATF) or Mandatory Frequency (MF) specified for that aerodrome",
+        "d": "Always 122.8 MHz"
+      }
+    },
+    {
+      "id": "P35",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "The purpose of a control zone (CZ) is to",
+      "answer": "b",
+      "choices": {
+        "a": "Restrict all flight to IFR in the vicinity of a city",
+        "b": "Extend controlled airspace from the surface upward around an airport with a control tower",
+        "c": "Protect low-level airways from VFR traffic",
+        "d": "Designate military training areas near civilian airports"
+      }
+    },
+    {
+      "id": "P36",
+      "section": "Chapter 3: Canadian Airspace",
+      "question": "A VFR aircraft flying above 3,000 feet AGL on a magnetic track of 090 degrees shall fly at",
+      "answer": "b",
+      "choices": {
+        "a": "Even thousands plus 500 feet (e.g., 4,500 feet)",
+        "b": "Odd thousands plus 500 feet (e.g., 3,500 feet)",
+        "c": "Even thousands (e.g., 4,000 feet)",
+        "d": "Odd thousands (e.g., 3,000 feet)"
+      }
+    },
+    {
+      "id": "P37",
+      "section": "Chapter 4: Map Work",
+      "question": "Compass deviation differs from magnetic variation in that deviation is caused by",
+      "answer": "b",
+      "choices": {
+        "a": "The difference between true north and geographic north",
+        "b": "Magnetic materials within the aircraft affecting the compass reading",
+        "c": "The rotation of the earth changing compass orientation",
+        "d": "High altitude reducing compass accuracy"
+      }
+    },
+    {
+      "id": "P38",
+      "section": "Chapter 4: Map Work",
+      "question": "If the true heading is 045 degrees and the magnetic variation is 15 degrees East, the magnetic heading is",
+      "answer": "b",
+      "choices": {
+        "a": "060 degrees",
+        "b": "030 degrees",
+        "c": "090 degrees",
+        "d": "015 degrees"
+      }
+    },
+    {
+      "id": "P39",
+      "section": "Chapter 4: Map Work",
+      "question": "When crabbing to correct for a crosswind and maintain a desired ground track, the heading will be",
+      "answer": "b",
+      "choices": {
+        "a": "The same as the desired ground track",
+        "b": "Upwind (into the wind) of the desired ground track",
+        "c": "Downwind of the desired ground track",
+        "d": "Perpendicular to the desired ground track"
+      }
+    },
+    {
+      "id": "P40",
+      "section": "Chapter 4: Map Work",
+      "question": "A pilot measures 4.5 centimetres between two points on a 1:500,000 scale VNC chart. The actual ground distance is",
+      "answer": "a",
+      "choices": {
+        "a": "22.5 km",
+        "b": "45 km",
+        "c": "2.25 km",
+        "d": "225 km"
+      }
+    },
+    {
+      "id": "P41",
+      "section": "Chapter 5: Flight Operations",
+      "question": "ATIS (Automatic Terminal Information Service) provides pilots with",
+      "answer": "b",
+      "choices": {
+        "a": "Real-time radar data and traffic information",
+        "b": "Recorded, non-control information about aerodrome conditions and weather",
+        "c": "Weather forecasts for the route ahead",
+        "d": "ATC clearances for approach and landing"
+      }
+    },
+    {
+      "id": "P42",
+      "section": "Chapter 5: Flight Operations",
+      "question": "A PIREP (Pilot Weather Report) is",
+      "answer": "b",
+      "choices": {
+        "a": "A forecast weather report issued by Environment Canada",
+        "b": "A real-time weather observation made by a pilot in flight and passed to ATC or FSS",
+        "c": "A post-flight weather analysis filed with NavCanada",
+        "d": "An automated surface weather observation at an aerodrome"
+      }
+    },
+    {
+      "id": "P43",
+      "section": "Chapter 5: Flight Operations",
+      "question": "Wake turbulence from a preceding aircraft is most dangerous when that aircraft is",
+      "answer": "c",
+      "choices": {
+        "a": "Flying fast and lightly loaded",
+        "b": "Flying at high altitude in cruise",
+        "c": "Flying slow, heavy, and in a clean configuration with flaps up",
+        "d": "Descending steeply on approach"
+      }
+    },
+    {
+      "id": "P44",
+      "section": "Chapter 5: Flight Operations",
+      "question": "Density altitude is defined as",
+      "answer": "b",
+      "choices": {
+        "a": "The altitude read directly from an altimeter set to local pressure",
+        "b": "Pressure altitude corrected for non-standard temperature",
+        "c": "The altitude shown on a topographical chart",
+        "d": "The actual height above the ground"
+      }
+    },
+    {
+      "id": "P45",
+      "section": "Chapter 5: Flight Operations",
+      "question": "At an airport with a high density altitude, a pilot should expect",
+      "answer": "b",
+      "choices": {
+        "a": "Improved aircraft performance due to thinner air",
+        "b": "Reduced aircraft performance, with a longer takeoff roll and lower climb rate",
+        "c": "No change in aircraft performance compared to sea level",
+        "d": "Improved engine performance due to reduced air resistance"
+      }
+    },
+    {
+      "id": "P46",
+      "section": "Chapter 5: Flight Operations",
+      "question": "UTC (Coordinated Universal Time) is used in aviation primarily because",
+      "answer": "b",
+      "choices": {
+        "a": "It is more precise than local atomic time",
+        "b": "It eliminates confusion caused by differences in local time zones across regions",
+        "c": "It automatically accounts for daylight saving time changes",
+        "d": "ICAO mandates it for commercial operations only"
+      }
+    },
+    {
+      "id": "P47",
+      "section": "Chapter 5: Flight Operations",
+      "question": "The METAR code \"OVC010\" indicates",
+      "answer": "b",
+      "choices": {
+        "a": "Overcast clouds at 10,000 feet AGL",
+        "b": "Overcast clouds at 1,000 feet AGL",
+        "c": "One-tenth cloud coverage at 1,000 feet AGL",
+        "d": "Overcast at 100 feet AGL"
+      }
+    },
+    {
+      "id": "P48",
+      "section": "Chapter 5: Flight Operations",
+      "question": "A SIGMET advises pilots of",
+      "answer": "b",
+      "choices": {
+        "a": "Routine weather conditions along a planned route",
+        "b": "Significant meteorological conditions that may affect all aircraft",
+        "c": "Surface wind conditions at specific airports",
+        "d": "Visibility conditions in terminal areas only"
+      }
+    },
+    {
+      "id": "P49",
+      "section": "Chapter 5: Flight Operations",
+      "question": "For a day VFR flight in Canada, the minimum fuel requirement is enough to",
+      "answer": "b",
+      "choices": {
+        "a": "Reach the destination with 20 minutes of reserve",
+        "b": "Reach the destination and then fly an additional 30 minutes at cruise power",
+        "c": "Reach the destination and continue to a filed alternate aerodrome",
+        "d": "Reach the destination with a 10% fuel reserve"
+      }
+    },
+    {
+      "id": "P50",
+      "section": "Chapter 5: Flight Operations",
+      "question": "In the phonetic alphabet, the letter \"N\" is pronounced",
+      "answer": "c",
+      "choices": {
+        "a": "Nevada",
+        "b": "Neptune",
+        "c": "November",
+        "d": "Nancy"
+      }
+    },
+    {
+      "id": "P51",
+      "section": "Chapter 5: Flight Operations",
+      "question": "When conducting a precautionary landing (not a declared emergency), the pilot should",
+      "answer": "c",
+      "choices": {
+        "a": "Squawk 7700 immediately",
+        "b": "Broadcast MAYDAY on 121.5 MHz",
+        "c": "Select a suitable landing area and notify ATC or FSS if possible",
+        "d": "Land immediately without any radio calls"
+      }
+    },
+    {
+      "id": "P52",
+      "section": "Chapter 5: Flight Operations",
+      "question": "An aircraft that has declared an in-flight emergency should squawk",
+      "answer": "b",
+      "choices": {
+        "a": "7600",
+        "b": "7700",
+        "c": "7500",
+        "d": "1200"
+      }
+    },
+    {
+      "id": "P53",
+      "section": "Chapter 5: Flight Operations",
+      "question": "The standard traffic circuit at an aerodrome consists of",
+      "answer": "a",
+      "choices": {
+        "a": "Upwind, crosswind, downwind, base, and final legs",
+        "b": "Takeoff, cruise, and approach legs",
+        "c": "Departure leg and arrival leg only",
+        "d": "Downwind, base, and final legs only"
+      }
+    },
+    {
+      "id": "P54",
+      "section": "Chapter 5: Flight Operations",
+      "question": "When departing from an uncontrolled airport with no stated circuit direction, the default circuit in Canada is",
+      "answer": "b",
+      "choices": {
+        "a": "Right-hand traffic",
+        "b": "Left-hand traffic",
+        "c": "Pilot's discretion",
+        "d": "Determined by the wind direction only"
+      }
+    },
+    {
+      "id": "P55",
+      "section": "Chapter 6: Human Factors",
+      "question": "Hyperventilation is caused by",
+      "answer": "b",
+      "choices": {
+        "a": "Insufficient oxygen at high altitude",
+        "b": "Breathing too rapidly, causing excessive loss of carbon dioxide from the blood",
+        "c": "Physical exhaustion after prolonged heavy exercise",
+        "d": "Exposure to carbon monoxide"
+      }
+    },
+    {
+      "id": "P56",
+      "section": "Chapter 6: Human Factors",
+      "question": "Early symptoms of hyperventilation include",
+      "answer": "a",
+      "choices": {
+        "a": "Tingling or numbness in the extremities and lightheadedness",
+        "b": "Increased alertness and improved vision",
+        "c": "Reduced heart rate and a sense of calm",
+        "d": "Increased strength and improved coordination"
+      }
+    },
+    {
+      "id": "P57",
+      "section": "Chapter 6: Human Factors",
+      "question": "The recommended treatment for hyperventilation is to",
+      "answer": "b",
+      "choices": {
+        "a": "Use supplemental oxygen immediately",
+        "b": "Consciously slow the breathing rate or breathe into a bag to restore CO2 levels",
+        "c": "Land at the nearest aerodrome immediately",
+        "d": "Drink water to rehydrate"
+      }
+    },
+    {
+      "id": "P58",
+      "section": "Chapter 6: Human Factors",
+      "question": "Carbon monoxide (CO) poisoning is especially hazardous because",
+      "answer": "b",
+      "choices": {
+        "a": "It causes oxygen to bind more tightly to hemoglobin",
+        "b": "It is colorless and odorless, and bonds to hemoglobin preventing oxygen transport",
+        "c": "It irritates the lungs and directly reduces breathing capacity",
+        "d": "It only affects non-smokers at altitude"
+      }
+    },
+    {
+      "id": "P59",
+      "section": "Chapter 6: Human Factors",
+      "question": "Spatial disorientation occurs when",
+      "answer": "b",
+      "choices": {
+        "a": "A pilot cannot identify familiar landmarks",
+        "b": "The vestibular system provides sensory information that conflicts with actual aircraft attitude",
+        "c": "The pilot flies too close to terrain",
+        "d": "The pilot loses awareness of airspace boundaries"
+      }
+    },
+    {
+      "id": "P60",
+      "section": "Chapter 6: Human Factors",
+      "question": "The \"IMSAFE\" personal readiness checklist stands for",
+      "answer": "b",
+      "choices": {
+        "a": "Instruments, Maps, Safety gear, Airspace, Fuel, Equipment",
+        "b": "Illness, Medication, Stress, Alcohol, Fatigue, Emotions/Eating",
+        "c": "IFR currency, Minimum requirements, Special conditions",
+        "d": "Intelligence, Memory, Skills, Alertness, Fitness, Experience"
+      }
+    },
+    {
+      "id": "P61",
+      "section": "Chapter 6: Human Factors",
+      "question": "The vestibular illusion known as \"the leans\" is best described as",
+      "answer": "b",
+      "choices": {
+        "a": "Nausea resulting from high G-forces in a steep turn",
+        "b": "A false sensation of banking after recovering from a prolonged banked turn",
+        "c": "The tendency to lean the fuel mixture control at high altitude",
+        "d": "Pain in the inner ear during rapid altitude changes"
+      }
+    },
+    {
+      "id": "P62",
+      "section": "Chapter 6: Human Factors",
+      "question": "Dehydration during flight",
+      "answer": "c",
+      "choices": {
+        "a": "Has no significant effect on a healthy pilot",
+        "b": "Improves concentration by raising blood sugar levels",
+        "c": "Can impair judgment, cause fatigue, and reduce pilot performance",
+        "d": "Only becomes dangerous below 5,000 feet ASL"
+      }
+    },
+    {
+      "id": "P63",
+      "section": "Chapter 6: Human Factors",
+      "question": "A pilot's night vision can be significantly impaired by",
+      "answer": "a",
+      "choices": {
+        "a": "Exposure to bright light, which depletes rhodopsin (visual purple) needed for dark adaptation",
+        "b": "Flying at altitudes above 5,000 feet ASL",
+        "c": "Consuming large amounts of water before flight",
+        "d": "High humidity conditions in the cockpit"
+      }
+    },
+    {
+      "id": "P64",
+      "section": "Chapter 6: Human Factors",
+      "question": "Stress in the cockpit can",
+      "answer": "c",
+      "choices": {
+        "a": "Increase pilot performance by sharpening focus",
+        "b": "Have no measurable effect on decision-making ability",
+        "c": "Impair judgment, narrow attention, and increase the likelihood of errors",
+        "d": "Only affect inexperienced pilots"
+      }
+    },
+    {
+      "id": "A1",
+      "section": "Chapter 4: Map Work",
+      "mapRegion": "vancouver",
+      "question": "What can be found at N48°41.03 W123°55.33?",
+      "answer": "d",
+      "choices": {
+        "a": "The Duncan aerodrome",
+        "b": "A hilltop",
+        "c": "A VORTAC",
+        "d": "CYA 118(A)(T)(H)"
+      }
+    },
+    {
+      "id": "A2",
+      "section": "Chapter 4: Map Work",
+      "mapRegion": "vancouver",
+      "question": "You are flying over Lake Cowichan (N48°49.44' W124°3.24') on a true heading (from your GPS) of 113o. What is your magnetic heading?",
+      "answer": "c",
+      "choices": {
+        "a": "129 o45'",
+        "b": "129 o30'",
+        "c": "96 o30'",
+        "d": "96 o15'"
+      }
+    },
+    {
+      "id": "A3",
+      "section": "Chapter 4: Map Work",
+      "mapRegion": "vancouver",
+      "question": "What are the coordinates for Victoria International Airport?",
+      "answer": "d",
+      "choices": {
+        "a": "N48°40.67' W123°32.10'",
+        "b": "N48°38.88' W123°38.38'",
+        "c": "N48°57.68' W122°27.77'",
+        "d": "N48°38.84' W123°25.89'"
+      }
+    },
+    {
+      "id": "A4",
+      "section": "Chapter 4: Map Work",
+      "mapRegion": "vancouver",
+      "question": "What activities can you expect in CYA 118 (A) (T) (H)?",
+      "answer": "a",
+      "choices": {
+        "a": "Soaring, training and helicopters",
+        "b": "Training, hang gliding and aerobatics",
+        "c": "Testing, aerobatics and helicopters",
+        "d": "Helicopters, testing and surveying work"
+      }
+    },
+    {
+      "id": "A5",
+      "section": "Chapter 4: Map Work",
+      "mapRegion": "vancouver",
+      "question": "What is the airspace within the CZ of the Nanaimo airport (N49°03.3' W123°52.2')?",
+      "answer": "b",
+      "choices": {
+        "a": "Class E",
+        "b": "Class D",
+        "c": "Class C",
+        "d": "Class G"
+      }
+    },
+    {
+      "id": "A6",
+      "section": "Chapter 4: Map Work",
+      "mapRegion": "vancouver",
+      "question": "What is the frequency used by the control tower at Nanaimo Airport?",
+      "answer": "c",
+      "choices": {
+        "a": "123.2 MHz",
+        "b": "122.1 MHz",
+        "c": "There is no control tower",
+        "d": "128.425 MHz"
+      }
+    },
+    {
+      "id": "A7",
+      "section": "Chapter 4: Map Work",
+      "mapRegion": "vancouver",
+      "question": "To what altitude does Class G airspace extends to just to the West (and outside of) the Nanaimo airport CZ?",
+      "answer": "c",
+      "choices": {
+        "a": "2,200'AGL",
+        "b": "9,500' ASL",
+        "c": "700' AGL",
+        "d": "1,500' AGL"
+      }
+    }
+  ]
+}
